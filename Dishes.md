@@ -7,3 +7,4 @@ Dishes have the following fields:
 * Last time Cooked (Date)
 * Category (List)
 * Vegetarian (bool)
+* Image
