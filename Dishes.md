@@ -5,3 +5,4 @@ Dishes have the following fields:
 * Ingredients (Autocomplete Text) with amount of Units (List)
 * Cookingtime (Time)
 * Category (List)
+* Vegetarian (bool)
