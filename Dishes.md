@@ -5,6 +5,6 @@ Dishes have the following fields:
 * Ingredients (Autocomplete Text) with amount of Units (List)
 * Cookingtime (Time)
 * Last time Cooked (Date)
-* Category (List)
+* Category (List) - one dish can be in more categories (n:m)
 * Vegetarian (bool)
 * Image
